@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+BSc in Computer Science. 
+Building projects slowly but steadily.
 <!--
 **korpins/korpins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
